@@ -152,5 +152,12 @@
   "spot_sell": 33.03,
   "source": "玉山銀行牌告",
   "source_key": "esun"
+ },
+ {
+  "date": "2026-12-09",
+  "spot_buy": 32.95,
+  "spot_sell": 33.05,
+  "source": "玉山銀行牌告",
+  "source_key": "esun"
  }
 ]
